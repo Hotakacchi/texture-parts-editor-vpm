@@ -1,0 +1,37 @@
+{
+  "name": "Texture Parts Editor",
+  "id": "com.textureparts.editor.listing",
+  "author": "Texture Parts Editor",
+  "url": "https://hotakacchi.github.io/texture-parts-editor-vpm/index.json",
+  "packages": {
+    "com.textureparts.editor": {
+      "versions": {
+        "0.3.0": {
+          "name": "com.textureparts.editor",
+          "displayName": "Texture Parts Editor",
+          "version": "0.3.0",
+          "unity": "2022.3",
+          "description": "Non-destructive avatar recoloring in the Unity Editor with interactive 3D and 2D previews, part masks, color presets, and PNG copy export.",
+          "author": {
+            "name": "Texture Parts Editor",
+            "url": "https://github.com/Hotakacchi/texture-parts-editor-vpm"
+          },
+          "dependencies": {
+            "com.unity.modules.imageconversion": "1.0.0"
+          },
+          "vpmDependencies": {},
+          "keywords": [
+            "texture",
+            "avatar",
+            "editor",
+            "vrchat"
+          ],
+          "url": "https://hotakacchi.github.io/texture-parts-editor-vpm/com.textureparts.editor-0.3.0.zip",
+          "repo": "https://hotakacchi.github.io/texture-parts-editor-vpm/index.json",
+          "changelogUrl": "https://github.com/Hotakacchi/texture-parts-editor-vpm#v030",
+          "zipSHA256": "6756ff068cb88bd59ba5acbbc39368515b7b618cfbd9b212749283464b0ba6c7"
+        }
+      }
+    }
+  }
+}
